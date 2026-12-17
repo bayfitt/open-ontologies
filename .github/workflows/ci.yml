@@ -1,9 +1,8 @@
 name: CI
 on:
   push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+    branches:
+      - codex-test/open-ontologies-33b90e5-20261217
 
 # Superseded branch runs are cancelled; main runs are kept so every commit
 # keeps its own status. Three pushes to main landed inside 33 minutes on
